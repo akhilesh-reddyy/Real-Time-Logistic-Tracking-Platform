@@ -1,0 +1,608 @@
+{
+  "PKG001": {
+    "id": "PKG001",
+    "name": "Premium Electronics Shipment",
+    "status": "Cancelled",
+    "origin": {
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "country": "Japan",
+      "continent": "Asia",
+      "name": "Tokyo"
+    },
+    "location": {
+      "lat": 35.68118229625123,
+      "lng": 139.43894730520034
+    },
+    "destination": {
+      "lat": 40.7128,
+      "lng": -74.006,
+      "country": "USA",
+      "continent": "North America",
+      "name": "New York"
+    },
+    "progress": 0,
+    "customer": "John Smith",
+    "customerPhone": "+1-227-499-1948",
+    "weight": "15.5 kg",
+    "priority": "High",
+    "distance": 10852,
+    "createdAt": "2025-11-19T20:10:06.730Z",
+    "lastUpdate": "2025-11-19T20:32:42.551Z",
+    "estimatedDelivery": "2025-11-27T09:01:50.701Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from Tokyo to New York",
+        "location": {
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "country": "Japan",
+          "continent": "Asia",
+          "name": "Tokyo"
+        },
+        "status": "In Transit",
+        "details": "Customer: John Smith, Weight: 15.5 kg, Distance: 10852 km"
+      },
+      {
+        "timestamp": "2025-11-19T20:32:44.464Z",
+        "event": "Package cancelled by user at 0% progress",
+        "location": {
+          "lat": 35.68118229625123,
+          "lng": 139.43894730520034
+        },
+        "status": "Cancelled",
+        "details": "Previous status: In Transit. Refund will be processed."
+      }
+    ],
+    "cancelledAt": "2025-11-19T20:32:44.464Z"
+  },
+  "PKG002": {
+    "id": "PKG002",
+    "name": "Medical Equipment Delivery",
+    "status": "In Transit",
+    "origin": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "country": "Germany",
+      "continent": "Europe",
+      "name": "Berlin"
+    },
+    "location": {
+      "lat": 43.6113055874203,
+      "lng": 27.61582822579326
+    },
+    "destination": {
+      "lat": -33.8688,
+      "lng": 151.2093,
+      "country": "Australia",
+      "continent": "Oceania",
+      "name": "Sydney"
+    },
+    "progress": 6,
+    "customer": "Dr. Sarah Johnson",
+    "customerPhone": "+1-206-157-7170",
+    "weight": "8.2 kg",
+    "priority": "High",
+    "distance": 16094,
+    "createdAt": "2025-11-19T20:10:06.731Z",
+    "lastUpdate": "2025-11-24T09:54:37.857Z",
+    "estimatedDelivery": "2025-12-01T00:24:36.728Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from Berlin to Sydney",
+        "location": {
+          "lat": 52.52,
+          "lng": 13.405,
+          "country": "Germany",
+          "continent": "Europe",
+          "name": "Berlin"
+        },
+        "status": "In Transit",
+        "details": "Customer: Dr. Sarah Johnson, Weight: 8.2 kg, Distance: 16094 km"
+      }
+    ]
+  },
+  "PKG003": {
+    "id": "PKG003",
+    "name": "Fashion Collection",
+    "status": "In Transit",
+    "origin": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "country": "France",
+      "continent": "Europe",
+      "name": "Paris"
+    },
+    "location": {
+      "lat": 47.32386877016499,
+      "lng": -10.133351736430145
+    },
+    "destination": {
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "country": "USA",
+      "continent": "North America",
+      "name": "Los Angeles"
+    },
+    "progress": 7,
+    "customer": "Emily Davis",
+    "customerPhone": "+1-888-672-4959",
+    "weight": "12.0 kg",
+    "priority": "Medium",
+    "distance": 9086,
+    "createdAt": "2025-11-19T20:10:06.731Z",
+    "lastUpdate": "2025-11-24T09:54:37.857Z",
+    "estimatedDelivery": "2025-11-26T03:35:37.259Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from Paris to Los Angeles",
+        "location": {
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "country": "France",
+          "continent": "Europe",
+          "name": "Paris"
+        },
+        "status": "In Transit",
+        "details": "Customer: Emily Davis, Weight: 12.0 kg, Distance: 9086 km"
+      }
+    ]
+  },
+  "PKG004": {
+    "id": "PKG004",
+    "name": "Automotive Parts",
+    "status": "In Transit",
+    "origin": {
+      "lat": 48.1351,
+      "lng": 11.582,
+      "country": "Germany",
+      "continent": "Europe",
+      "name": "Munich"
+    },
+    "location": {
+      "lat": 46.222519802644136,
+      "lng": 24.01503278262757
+    },
+    "destination": {
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "country": "China",
+      "continent": "Asia",
+      "name": "Shanghai"
+    },
+    "progress": 8,
+    "customer": "Michael Brown",
+    "customerPhone": "+1-289-150-8977",
+    "weight": "25.8 kg",
+    "priority": "Medium",
+    "distance": 8777,
+    "createdAt": "2025-11-19T20:10:06.731Z",
+    "lastUpdate": "2025-11-24T09:54:37.858Z",
+    "estimatedDelivery": "2025-11-25T22:27:03.263Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from Munich to Shanghai",
+        "location": {
+          "lat": 48.1351,
+          "lng": 11.582,
+          "country": "Germany",
+          "continent": "Europe",
+          "name": "Munich"
+        },
+        "status": "In Transit",
+        "details": "Customer: Michael Brown, Weight: 25.8 kg, Distance: 8777 km"
+      }
+    ]
+  },
+  "PKG005": {
+    "id": "PKG005",
+    "name": "Pharmaceutical Supplies",
+    "status": "In Transit",
+    "origin": {
+      "lat": 47.3769,
+      "lng": 8.5417,
+      "country": "Switzerland",
+      "continent": "Europe",
+      "name": "Zurich"
+    },
+    "location": {
+      "lat": 40.62340550743924,
+      "lng": 23.894314993466136
+    },
+    "destination": {
+      "lat": 19.076,
+      "lng": 72.8777,
+      "country": "India",
+      "continent": "Asia",
+      "name": "Mumbai"
+    },
+    "progress": 20,
+    "customer": "Dr. Jennifer Lee",
+    "customerPhone": "+1-628-730-5356",
+    "weight": "5.5 kg",
+    "priority": "High",
+    "distance": 6541,
+    "createdAt": "2025-11-19T20:10:06.731Z",
+    "lastUpdate": "2025-11-24T09:54:37.858Z",
+    "estimatedDelivery": "2025-11-24T09:11:07.741Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from Zurich to Mumbai",
+        "location": {
+          "lat": 47.3769,
+          "lng": 8.5417,
+          "country": "Switzerland",
+          "continent": "Europe",
+          "name": "Zurich"
+        },
+        "status": "In Transit",
+        "details": "Customer: Dr. Jennifer Lee, Weight: 5.5 kg, Distance: 6541 km"
+      }
+    ]
+  },
+  "PKG006": {
+    "id": "PKG006",
+    "name": "Art Collection",
+    "status": "In Transit",
+    "origin": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "country": "UK",
+      "continent": "Europe",
+      "name": "London"
+    },
+    "location": {
+      "lat": 44.31371809809189,
+      "lng": 15.023550292702515
+    },
+    "destination": {
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "country": "UAE",
+      "continent": "Middle East",
+      "name": "Dubai"
+    },
+    "progress": 23,
+    "customer": "Jessica Miller",
+    "customerPhone": "+1-300-514-3908",
+    "weight": "18.3 kg",
+    "priority": "High",
+    "distance": 5473,
+    "createdAt": "2025-11-19T20:10:06.731Z",
+    "lastUpdate": "2025-11-24T09:54:37.858Z",
+    "estimatedDelivery": "2025-11-23T15:23:32.514Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from London to Dubai",
+        "location": {
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "country": "UK",
+          "continent": "Europe",
+          "name": "London"
+        },
+        "status": "In Transit",
+        "details": "Customer: Jessica Miller, Weight: 18.3 kg, Distance: 5473 km"
+      }
+    ]
+  },
+  "PKG007": {
+    "id": "PKG007",
+    "name": "Industrial Equipment",
+    "status": "In Transit",
+    "origin": {
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "country": "USA",
+      "continent": "North America",
+      "name": "Chicago"
+    },
+    "location": {
+      "lat": 34.77169138806063,
+      "lng": -83.177039576197
+    },
+    "destination": {
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "country": "Brazil",
+      "continent": "South America",
+      "name": "São Paulo"
+    },
+    "progress": 10,
+    "customer": "Christopher Taylor",
+    "customerPhone": "+1-599-841-2842",
+    "weight": "45.2 kg",
+    "priority": "Low",
+    "distance": 8408,
+    "createdAt": "2025-11-19T20:10:06.731Z",
+    "lastUpdate": "2025-11-24T09:54:37.858Z",
+    "estimatedDelivery": "2025-11-25T16:18:09.032Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from Chicago to São Paulo",
+        "location": {
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "country": "USA",
+          "continent": "North America",
+          "name": "Chicago"
+        },
+        "status": "In Transit",
+        "details": "Customer: Christopher Taylor, Weight: 45.2 kg, Distance: 8408 km"
+      }
+    ]
+  },
+  "PKG008": {
+    "id": "PKG008",
+    "name": "Luxury Watches",
+    "status": "In Transit",
+    "origin": {
+      "lat": 46.2044,
+      "lng": 6.1432,
+      "country": "Switzerland",
+      "continent": "Europe",
+      "name": "Geneva"
+    },
+    "location": {
+      "lat": 42.58340396068002,
+      "lng": 22.520039215217004
+    },
+    "destination": {
+      "lat": 22.3193,
+      "lng": 114.1694,
+      "country": "Hong Kong",
+      "continent": "Asia",
+      "name": "Hong Kong"
+    },
+    "progress": 11,
+    "customer": "Amanda Anderson",
+    "customerPhone": "+1-654-814-9984",
+    "weight": "2.1 kg",
+    "priority": "High",
+    "distance": 9523,
+    "createdAt": "2025-11-19T20:10:06.731Z",
+    "lastUpdate": "2025-11-24T09:54:37.858Z",
+    "estimatedDelivery": "2025-11-26T10:53:00.035Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:10:06.731Z",
+        "event": "Package created and dispatched from Geneva to Hong Kong",
+        "location": {
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "country": "Switzerland",
+          "continent": "Europe",
+          "name": "Geneva"
+        },
+        "status": "In Transit",
+        "details": "Customer: Amanda Anderson, Weight: 2.1 kg, Distance: 9523 km"
+      }
+    ]
+  },
+  "PKG009": {
+    "id": "PKG009",
+    "name": "Rishi",
+    "status": "In Transit",
+    "origin": {
+      "lat": 24.2539,
+      "lng": 54.3773,
+      "country": "UAE",
+      "continent": "Middle East",
+      "name": "Abu Dhabi"
+    },
+    "location": {
+      "lat": 19.76152367763074,
+      "lng": 70.42835523752161
+    },
+    "destination": {
+      "lat": 19.076,
+      "lng": 72.8777,
+      "country": "India",
+      "continent": "Asia",
+      "name": "Mumbai"
+    },
+    "progress": 87,
+    "customer": "Rishi",
+    "customerPhone": "+1-944-488-8197",
+    "weight": "1 kg",
+    "priority": "High",
+    "distance": 1995,
+    "createdAt": "2025-11-19T20:20:32.673Z",
+    "lastUpdate": "2025-11-24T09:54:37.858Z",
+    "estimatedDelivery": "2025-11-21T05:35:10.511Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-19T20:20:32.673Z",
+        "event": "Package created and dispatched from Abu Dhabi to Mumbai",
+        "location": {
+          "lat": 24.2539,
+          "lng": 54.3773,
+          "country": "UAE",
+          "continent": "Middle East",
+          "name": "Abu Dhabi"
+        },
+        "status": "In Transit",
+        "details": "Customer: Rishi, Weight: 1 kg, Distance: 1995 km"
+      },
+      {
+        "timestamp": "2025-11-20T18:53:06.950Z",
+        "event": "Journey 25% complete",
+        "location": {
+          "lat": 22.967797020712023,
+          "lng": 58.97248715271365
+        },
+        "status": "In Transit",
+        "details": "Customer: Rishi, Remaining: 1506 km"
+      },
+      {
+        "timestamp": "2025-11-21T01:34:45.883Z",
+        "event": "Journey 50% complete",
+        "location": {
+          "lat": 21.668096476884102,
+          "lng": 63.61625778193176
+        },
+        "status": "In Transit",
+        "details": "Customer: Rishi, Remaining: 1007 km"
+      },
+      {
+        "timestamp": "2025-11-24T06:38:42.662Z",
+        "event": "Journey 75% complete",
+        "location": {
+          "lat": 20.379727236838466,
+          "lng": 68.21954218072949
+        },
+        "status": "In Transit",
+        "details": "Customer: Rishi, Remaining: 509 km"
+      }
+    ]
+  },
+  "PKG010": {
+    "id": "PKG010",
+    "name": "Rishi",
+    "status": "Delivered",
+    "origin": {
+      "lat": 24.2539,
+      "lng": 54.3773,
+      "country": "UAE",
+      "continent": "Middle East",
+      "name": "Abu Dhabi"
+    },
+    "location": {
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "country": "UAE",
+      "continent": "Middle East",
+      "name": "Dubai"
+    },
+    "destination": {
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "country": "UAE",
+      "continent": "Middle East",
+      "name": "Dubai"
+    },
+    "progress": 100,
+    "customer": "Shrini",
+    "customerPhone": "+1-368-764-9786",
+    "weight": "2 kg",
+    "priority": "High",
+    "distance": 139,
+    "createdAt": "2025-11-24T05:15:29.641Z",
+    "lastUpdate": "2025-11-24T06:36:33.614Z",
+    "estimatedDelivery": "2025-11-24T07:34:30.099Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-24T05:15:29.641Z",
+        "event": "Package created and dispatched from Abu Dhabi to Dubai",
+        "location": {
+          "lat": 24.2539,
+          "lng": 54.3773,
+          "country": "UAE",
+          "continent": "Middle East",
+          "name": "Abu Dhabi"
+        },
+        "status": "In Transit",
+        "details": "Customer: Shrini, Weight: 2 kg, Distance: 139 km"
+      },
+      {
+        "timestamp": "2025-11-24T05:42:03.540Z",
+        "event": "Journey 25% complete",
+        "location": {
+          "lat": 24.486753040994998,
+          "lng": 54.596097131275094
+        },
+        "status": "In Transit",
+        "details": "Customer: Shrini, Remaining: 105 km"
+      },
+      {
+        "timestamp": "2025-11-24T06:20:45.255Z",
+        "event": "Journey 50% complete",
+        "location": {
+          "lat": 24.724420712536883,
+          "lng": 54.819418263384826
+        },
+        "status": "In Transit",
+        "details": "Customer: Shrini, Remaining: 70 km"
+      },
+      {
+        "timestamp": "2025-11-24T06:36:33.615Z",
+        "event": "Package delivered to Shrini at Dubai",
+        "location": {
+          "lat": 25.2048,
+          "lng": 55.2708,
+          "country": "UAE",
+          "continent": "Middle East",
+          "name": "Dubai"
+        },
+        "status": "Delivered",
+        "details": "Weight: 2 kg, Total distance: 139 km"
+      }
+    ],
+    "deliveredAt": "2025-11-24T06:36:33.615Z"
+  },
+  "PKG011": {
+    "id": "PKG011",
+    "name": "Mobile",
+    "status": "Cancelled",
+    "origin": {
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "country": "UAE",
+      "continent": "Middle East",
+      "name": "Dubai"
+    },
+    "location": {
+      "lat": 25.25735136459233,
+      "lng": 54.82040196655904
+    },
+    "destination": {
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "country": "USA",
+      "continent": "North America",
+      "name": "Chicago"
+    },
+    "progress": 0,
+    "customer": "Vishnu",
+    "customerPhone": "+1-660-420-9384",
+    "weight": "5 kg",
+    "priority": "High",
+    "distance": 11637,
+    "createdAt": "2025-11-24T09:01:28.676Z",
+    "lastUpdate": "2025-11-24T09:44:07.680Z",
+    "estimatedDelivery": "2025-12-02T10:58:51.483Z",
+    "trackingHistory": [
+      {
+        "timestamp": "2025-11-24T09:01:28.676Z",
+        "event": "Package created and dispatched from Dubai to Chicago",
+        "location": {
+          "lat": 25.2048,
+          "lng": 55.2708,
+          "country": "UAE",
+          "continent": "Middle East",
+          "name": "Dubai"
+        },
+        "status": "In Transit",
+        "details": "Customer: Vishnu, Weight: 5 kg, Distance: 11637 km"
+      },
+      {
+        "timestamp": "2025-11-24T09:44:10.626Z",
+        "event": "Package cancelled by user at 0% progress",
+        "location": {
+          "lat": 25.25735136459233,
+          "lng": 54.82040196655904
+        },
+        "status": "Cancelled",
+        "details": "Previous status: In Transit. Refund will be processed."
+      }
+    ],
+    "cancelledAt": "2025-11-24T09:44:10.626Z"
+  }
+}
